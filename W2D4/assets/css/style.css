@@ -25,3 +25,30 @@
 section {
   scroll-margin-top: 90px;
 }
+
+/* offerta del giorno: foto più bassa */
+.daily-img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* le card si alzano al passaggio del mouse */
+.card-viaggio {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-viaggio:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important; /* per battere shadow-sm */
+}
+
+/* last minute: foto verticali con il testo sopra */
+.last-img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+/* sfumatura scura in basso per leggere il testo */
+.last-overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent 60%);
+}
