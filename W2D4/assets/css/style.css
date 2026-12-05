@@ -1,0 +1,5 @@
+/* Copertine delle card: stesse proporzioni per tutte */
+.card-img-top {
+  aspect-ratio: 3 / 2;  /* larghezza : altezza */
+  object-fit: cover;    /* riempie lo spazio tagliando i bordi, senza deformare */
+}
