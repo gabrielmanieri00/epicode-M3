@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" width="420" height="96">
+  <g transform="translate(8 16)">
+    <circle cx="32" cy="32" r="30" fill="#0d6efd"/>
+    <path d="M14 42 C 22 46, 30 44, 36 38" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 5"/>
+    <path d="M50 16 L22 30 L32 33 L35 43 Z" fill="#ffffff"/>
+    <path d="M50 16 L32 33 L35 43 Z" fill="#cfe2ff"/>
+  </g>
+  <text x="90" y="58" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="1">Wander<tspan fill="#6ea8fe">lust</tspan></text>
+  <text x="92" y="82" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#e9ecef" letter-spacing="4">AGENZIA DI VIAGGI</text>
+</svg>

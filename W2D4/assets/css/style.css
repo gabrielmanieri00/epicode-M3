@@ -1,5 +1,27 @@
-/* Copertine delle card: stesse proporzioni per tutte */
+/* stesse proporzioni per tutte le immagini delle card */
 .card-img-top {
-  aspect-ratio: 3 / 2;  /* larghezza : altezza */
-  object-fit: cover;    /* riempie lo spazio tagliando i bordi, senza deformare */
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+/* jumbotron */
+.hero {
+  background-color: #052c65; /* se la foto non carica */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("../img/hero.jpg");
+  background-size: cover;
+  background-position: center 76%;
+  padding: 6rem 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* il logo è un'immagine, text-shadow non funziona */
+.hero img {
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 1));
+}
+
+/* altezza della navbar sticky, altrimenti copre i titoli */
+section {
+  scroll-margin-top: 90px;
 }
