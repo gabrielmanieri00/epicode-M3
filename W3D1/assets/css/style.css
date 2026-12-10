@@ -1,0 +1,25 @@
+.navbar-brand img {
+    width: 30px;
+    height: auto;
+}
+
+.btn-icon {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    background-color: #f1f1f5;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.dot-notifica {
+    background-color: #754ffe;
+}
+
+.dot-avatar {
+    background-color: #19c795;
+}
