@@ -23,3 +23,24 @@
 .dot-avatar {
     background-color: #19c795;
 }
+ #hero{
+    background-color:#754ffe;
+ }
+
+.btn-verde {
+    background-color: #19c795;
+    color: #fff;
+}
+
+.btn-verde:hover {
+    background-color: #15a87e;
+    color: #fff;
+}
+
+.btn-hero {
+    margin-top: 0.5rem;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border-radius: 0.25rem;
+}
