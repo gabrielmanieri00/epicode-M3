@@ -44,3 +44,20 @@
     font-weight: 600;
     border-radius: 0.25rem;
 }
+
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    background-color: #fff3e6;
+    color: #e8a15f;
+}
+
+.sezione-corsi {
+    padding: 3rem 0;
+}
+
+@media (min-width: 992px) {
+    .sezione-corsi {
+        padding: 5rem 0;
+    }
+}
