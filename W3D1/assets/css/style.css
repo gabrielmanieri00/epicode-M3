@@ -61,3 +61,13 @@
         padding: 5rem 0;
     }
 }
+
+.avatar-card {
+    width: 24px;
+    height: 24px;
+    object-fit: cover;
+}
+
+.livello {
+    color: #754ffe;
+}
