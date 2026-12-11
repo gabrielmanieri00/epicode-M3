@@ -30,13 +30,36 @@
                             <span class="visually-hidden">New alerts</span>
                         </span>
                     </button>
-                    <button type="button" class="btn p-0 position-relative">
-                        <img src="./assets/img/avatar-1.jpg" alt="Avatar utente" class="avatar rounded-circle">
-                        <span
-                            class="position-absolute bottom-0 end-0 p-1 border border-light rounded-circle dot-avatar">
-                            <span class="visually-hidden">New alerts</span>
-                        </span>
-                    </button>
+                    <div class="dropdown">
+                        <button type="button" class="btn p-0 border-0 position-relative" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="./assets/img/avatar-1.jpg" alt="Avatar utente" class="avatar rounded-circle">
+                            <span class="position-absolute bottom-0 end-0 p-1 border border-light rounded-circle dot-avatar">
+                                <span class="visually-hidden">Online</span>
+                            </span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end shadow border-0 menu-utente">
+                            <li class="d-flex align-items-center gap-3 px-3 py-2">
+                                <div class="position-relative flex-shrink-0">
+                                    <img src="./assets/img/avatar-1.jpg" alt="Annette Black" class="avatar rounded-circle">
+                                    <span class="position-absolute bottom-0 end-0 p-1 border border-light rounded-circle dot-avatar"></span>
+                                </div>
+                                <div>
+                                    <p class="mb-0">Annette Black</p>
+                                    <p class="mb-0 small text-secondary">annette@geeksui.com</p>
+                                </div>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item d-flex align-items-center gap-2" href="#"><i class="bi bi-person"></i>Profile</a></li>
+                            <li><a class="dropdown-item d-flex align-items-center gap-2" href="#"><i class="bi bi-star"></i>Subscription</a></li>
+                            <li><a class="dropdown-item d-flex align-items-center gap-2" href="#"><i class="bi bi-gear"></i>Settings</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item d-flex align-items-center gap-2" href="#"><i class="bi bi-power"></i>Sign Out</a></li>
+                        </ul>
+                    </div>
                 </div>
                 <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse"
                     data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
@@ -58,7 +81,7 @@
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                                 aria-expanded="false">
-                                Landing
+                                Landings
                             </a>
                             <ul class="dropdown-menu">
                                 <li><a class="dropdown-item" href="#">Action</a></li>
@@ -170,10 +193,13 @@
                             <div class="row g-3 g-lg-4">
                                 <div class="col-6 col-lg-3">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-graphql.jpg" class="card-img-top" alt="Corso GraphQL">
+                                        <img src="./assets/img/course-graphql.jpg" class="card-img-top"
+                                            alt="Corso GraphQL">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">GraphQL: introduction to graphQL for beginners</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">GraphQL: introduction to graphQL for
+                                                beginners</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>2h 40m</span>
@@ -199,9 +225,11 @@
                                                 <del class="small text-secondary">$600</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-5.jpg" alt="Brooklyn Simmons" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-5.jpg" alt="Brooklyn Simmons"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Brooklyn Simmons</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -210,10 +238,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-javascript.jpg" class="card-img-top" alt="Corso JavaScript">
+                                        <img src="./assets/img/course-javascript.jpg" class="card-img-top"
+                                            alt="Corso JavaScript">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">A Complete Beginner’s Guide to JavaScript</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">A Complete Beginner’s Guide to JavaScript
+                                            </h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>4h 10m</span>
@@ -239,9 +270,11 @@
                                                 <del class="small text-secondary">$850</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-3.jpg" alt="Jenny Wilson" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-3.jpg" alt="Jenny Wilson"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Jenny Wilson</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -250,10 +283,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3 d-none d-lg-block">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-node.jpg" class="card-img-top" alt="Corso Node.js">
+                                        <img src="./assets/img/course-node.jpg" class="card-img-top"
+                                            alt="Corso Node.js">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB Development</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB
+                                                Development</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>2h 00m</span>
@@ -279,9 +315,11 @@
                                                 <del class="small text-secondary">$950</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sina Ray</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -290,10 +328,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3 d-none d-lg-block">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-laravel.jpg" class="card-img-top" alt="Corso Laravel">
+                                        <img src="./assets/img/course-laravel.jpg" class="card-img-top"
+                                            alt="Corso Laravel">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">Laravel: The Ultimate Beginner’s Guide to Learn</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">Laravel: The Ultimate Beginner’s Guide to
+                                                Learn</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>1h 00m</span>
@@ -319,9 +360,11 @@
                                                 <del class="small text-secondary">$220</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-7.jpg" alt="Sobo Rikhan" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-7.jpg" alt="Sobo Rikhan"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sobo Rikhan</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -334,10 +377,12 @@
                             <div class="row g-3 g-lg-4">
                                 <div class="col-6 col-lg-3 d-none d-lg-block">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-angular.jpg" class="card-img-top" alt="Corso Angular">
+                                        <img src="./assets/img/course-angular.jpg" class="card-img-top"
+                                            alt="Corso Angular">
                                         <div class="card-body">
                                             <h3 class="card-title fw-normal">Angular: Build Your First Web App</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>3h 30m</span>
@@ -363,9 +408,11 @@
                                                 <del class="small text-secondary">$800</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-4.jpg" alt="Miston Wilson" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-4.jpg" alt="Miston Wilson"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Miston Wilson</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -376,8 +423,10 @@
                                     <div class="card h-100 border-0 shadow-sm">
                                         <img src="./assets/img/course-css.jpg" class="card-img-top" alt="Corso CSS">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">CSS: The Complete Guide to Modern Layouts</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">CSS: The Complete Guide to Modern Layouts
+                                            </h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>2h 15m</span>
@@ -403,9 +452,11 @@
                                                 <del class="small text-secondary">$400</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-2.jpg" alt="April Noms" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-2.jpg" alt="April Noms"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">April Noms</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -414,10 +465,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-node.jpg" class="card-img-top" alt="Corso Node.js">
+                                        <img src="./assets/img/course-node.jpg" class="card-img-top"
+                                            alt="Corso Node.js">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB Development</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB
+                                                Development</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>2h 00m</span>
@@ -443,9 +497,11 @@
                                                 <del class="small text-secondary">$950</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sina Ray</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -454,10 +510,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-laravel.jpg" class="card-img-top" alt="Corso Laravel">
+                                        <img src="./assets/img/course-laravel.jpg" class="card-img-top"
+                                            alt="Corso Laravel">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">Laravel: The Ultimate Beginner’s Guide to Learn</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">Laravel: The Ultimate Beginner’s Guide to
+                                                Learn</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>1h 00m</span>
@@ -483,9 +542,11 @@
                                                 <del class="small text-secondary">$220</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-7.jpg" alt="Sobo Rikhan" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-7.jpg" alt="Sobo Rikhan"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sobo Rikhan</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -495,11 +556,13 @@
                             </div>
                         </div>
                     </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRecommended" data-bs-slide="prev">
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRecommended"
+                        data-bs-slide="prev">
                         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Previous</span>
                     </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRecommended" data-bs-slide="next">
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRecommended"
+                        data-bs-slide="next">
                         <span class="carousel-control-next-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Next</span>
                     </button>
@@ -517,8 +580,10 @@
                                     <div class="card h-100 border-0 shadow-sm">
                                         <img src="./assets/img/course-html.jpg" class="card-img-top" alt="Corso HTML">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">HTML Full Course - Build a Website Tutorial</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">HTML Full Course - Build a Website Tutorial
+                                            </h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>3h 16m</span>
@@ -544,9 +609,11 @@
                                                 <del class="small text-secondary">$700</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-4.jpg" alt="Miston Wilson" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-4.jpg" alt="Miston Wilson"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Miston Wilson</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -555,10 +622,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-javascript.jpg" class="card-img-top" alt="Corso JavaScript">
+                                        <img src="./assets/img/course-javascript.jpg" class="card-img-top"
+                                            alt="Corso JavaScript">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">A Complete Beginner’s Guide to JavaScript</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">A Complete Beginner’s Guide to JavaScript
+                                            </h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>4h 10m</span>
@@ -584,9 +654,11 @@
                                                 <del class="small text-secondary">$850</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-3.jpg" alt="Jenny Wilson" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-3.jpg" alt="Jenny Wilson"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Jenny Wilson</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -595,10 +667,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3 d-none d-lg-block">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-node.jpg" class="card-img-top" alt="Corso Node.js">
+                                        <img src="./assets/img/course-node.jpg" class="card-img-top"
+                                            alt="Corso Node.js">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB Development</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB
+                                                Development</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>2h 00m</span>
@@ -624,9 +699,11 @@
                                                 <del class="small text-secondary">$950</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sina Ray</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -637,8 +714,10 @@
                                     <div class="card h-100 border-0 shadow-sm">
                                         <img src="./assets/img/course-react.jpg" class="card-img-top" alt="Corso React">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">How to easily create a website with React</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">How to easily create a website with React
+                                            </h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>3h 55m</span>
@@ -664,9 +743,11 @@
                                                 <del class="small text-secondary">$750</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-2.jpg" alt="April Noms" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-2.jpg" alt="April Noms"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">April Noms</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -679,10 +760,12 @@
                             <div class="row g-3 g-lg-4">
                                 <div class="col-6 col-lg-3 d-none d-lg-block">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-python.jpg" class="card-img-top" alt="Corso Python">
+                                        <img src="./assets/img/course-python.jpg" class="card-img-top"
+                                            alt="Corso Python">
                                         <div class="card-body">
                                             <h3 class="card-title fw-normal">Python for Beginners: Learn to Code</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>4h 00m</span>
@@ -708,9 +791,11 @@
                                                 <del class="small text-secondary">$600</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-5.jpg" alt="Brooklyn Simmons" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-5.jpg" alt="Brooklyn Simmons"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Brooklyn Simmons</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -719,10 +804,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3 d-none d-lg-block">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-wordpress.jpg" class="card-img-top" alt="Corso WordPress">
+                                        <img src="./assets/img/course-wordpress.jpg" class="card-img-top"
+                                            alt="Corso WordPress">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">WordPress: Build a Website from Scratch</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">WordPress: Build a Website from Scratch
+                                            </h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>2h 30m</span>
@@ -748,9 +836,11 @@
                                                 <del class="small text-secondary">$350</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-7.jpg" alt="Sobo Rikhan" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-7.jpg" alt="Sobo Rikhan"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sobo Rikhan</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -759,10 +849,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-node.jpg" class="card-img-top" alt="Corso Node.js">
+                                        <img src="./assets/img/course-node.jpg" class="card-img-top"
+                                            alt="Corso Node.js">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB Development</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB
+                                                Development</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>2h 00m</span>
@@ -788,9 +881,11 @@
                                                 <del class="small text-secondary">$950</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sina Ray</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -801,8 +896,10 @@
                                     <div class="card h-100 border-0 shadow-sm">
                                         <img src="./assets/img/course-react.jpg" class="card-img-top" alt="Corso React">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">How to easily create a website with React</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">How to easily create a website with React
+                                            </h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>3h 55m</span>
@@ -828,9 +925,11 @@
                                                 <del class="small text-secondary">$750</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-2.jpg" alt="April Noms" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-2.jpg" alt="April Noms"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">April Noms</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -840,11 +939,13 @@
                             </div>
                         </div>
                     </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselPopular" data-bs-slide="prev">
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselPopular"
+                        data-bs-slide="prev">
                         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Previous</span>
                     </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselPopular" data-bs-slide="next">
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselPopular"
+                        data-bs-slide="next">
                         <span class="carousel-control-next-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Next</span>
                     </button>
@@ -860,10 +961,12 @@
                             <div class="row g-3 g-lg-4">
                                 <div class="col-6 col-lg-3">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-gatsby.jpg" class="card-img-top" alt="Corso Gatsby">
+                                        <img src="./assets/img/course-gatsby.jpg" class="card-img-top"
+                                            alt="Corso Gatsby">
                                         <div class="card-body">
                                             <h3 class="card-title fw-normal">Revolutionize how you build the web</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>1h 46m</span>
@@ -889,9 +992,11 @@
                                                 <del class="small text-secondary">$850</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-3.jpg" alt="Jenny Wilson" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-3.jpg" alt="Jenny Wilson"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Jenny Wilson</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -902,8 +1007,10 @@
                                     <div class="card h-100 border-0 shadow-sm">
                                         <img src="./assets/img/course-html.jpg" class="card-img-top" alt="Corso HTML">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">HTML Full Course - Build a Website Tutorial</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">HTML Full Course - Build a Website Tutorial
+                                            </h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>3h 16m</span>
@@ -929,9 +1036,11 @@
                                                 <del class="small text-secondary">$700</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-4.jpg" alt="Miston Wilson" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-4.jpg" alt="Miston Wilson"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Miston Wilson</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -940,10 +1049,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3 d-none d-lg-block">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-node.jpg" class="card-img-top" alt="Corso Node.js">
+                                        <img src="./assets/img/course-node.jpg" class="card-img-top"
+                                            alt="Corso Node.js">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB Development</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB
+                                                Development</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>2h 00m</span>
@@ -969,9 +1081,11 @@
                                                 <del class="small text-secondary">$950</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sina Ray</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -980,10 +1094,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3 d-none d-lg-block">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-laravel.jpg" class="card-img-top" alt="Corso Laravel">
+                                        <img src="./assets/img/course-laravel.jpg" class="card-img-top"
+                                            alt="Corso Laravel">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">Laravel: The Ultimate Beginner’s Guide to Learn</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">Laravel: The Ultimate Beginner’s Guide to
+                                                Learn</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>1h 00m</span>
@@ -1009,9 +1126,11 @@
                                                 <del class="small text-secondary">$220</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-7.jpg" alt="Sobo Rikhan" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-7.jpg" alt="Sobo Rikhan"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sobo Rikhan</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -1026,8 +1145,10 @@
                                     <div class="card h-100 border-0 shadow-sm">
                                         <img src="./assets/img/course-react.jpg" class="card-img-top" alt="Corso React">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">How to easily create a website with React</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">How to easily create a website with React
+                                            </h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>3h 55m</span>
@@ -1053,9 +1174,11 @@
                                                 <del class="small text-secondary">$750</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-2.jpg" alt="April Noms" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-2.jpg" alt="April Noms"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">April Noms</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -1064,10 +1187,12 @@
                                 </div>
                                 <div class="col-6 col-lg-3 d-none d-lg-block">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-angular.jpg" class="card-img-top" alt="Corso Angular">
+                                        <img src="./assets/img/course-angular.jpg" class="card-img-top"
+                                            alt="Corso Angular">
                                         <div class="card-body">
                                             <h3 class="card-title fw-normal">Angular: Build Your First Web App</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>3h 30m</span>
@@ -1093,9 +1218,11 @@
                                                 <del class="small text-secondary">$800</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-4.jpg" alt="Miston Wilson" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-4.jpg" alt="Miston Wilson"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Miston Wilson</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -1104,10 +1231,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-node.jpg" class="card-img-top" alt="Corso Node.js">
+                                        <img src="./assets/img/course-node.jpg" class="card-img-top"
+                                            alt="Corso Node.js">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB Development</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">Beginning Node.js, Express &amp; MongoDB
+                                                Development</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>2h 00m</span>
@@ -1133,9 +1263,11 @@
                                                 <del class="small text-secondary">$950</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-6.jpg" alt="Sina Ray"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sina Ray</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -1144,10 +1276,13 @@
                                 </div>
                                 <div class="col-6 col-lg-3">
                                     <div class="card h-100 border-0 shadow-sm">
-                                        <img src="./assets/img/course-laravel.jpg" class="card-img-top" alt="Corso Laravel">
+                                        <img src="./assets/img/course-laravel.jpg" class="card-img-top"
+                                            alt="Corso Laravel">
                                         <div class="card-body">
-                                            <h3 class="card-title fw-normal">Laravel: The Ultimate Beginner’s Guide to Learn</h3>
-                                            <div class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
+                                            <h3 class="card-title fw-normal">Laravel: The Ultimate Beginner’s Guide to
+                                                Learn</h3>
+                                            <div
+                                                class="d-flex flex-wrap gap-3 align-items-center small text-secondary mb-2">
                                                 <span class="d-flex align-items-center gap-1">
                                                     <i class="bi bi-clock"></i>
                                                     <span>1h 00m</span>
@@ -1173,9 +1308,11 @@
                                                 <del class="small text-secondary">$220</del>
                                             </div>
                                         </div>
-                                        <div class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
+                                        <div
+                                            class="card-footer bg-white d-flex align-items-center justify-content-between py-3">
                                             <div class="d-flex align-items-center gap-2">
-                                                <img src="./assets/img/avatar-7.jpg" alt="Sobo Rikhan" class="avatar-card rounded-circle">
+                                                <img src="./assets/img/avatar-7.jpg" alt="Sobo Rikhan"
+                                                    class="avatar-card rounded-circle">
                                                 <span class="small text-secondary">Sobo Rikhan</span>
                                             </div>
                                             <i class="bi bi-bookmark text-secondary"></i>
@@ -1185,11 +1322,13 @@
                             </div>
                         </div>
                     </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselTrending" data-bs-slide="prev">
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselTrending"
+                        data-bs-slide="prev">
                         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Previous</span>
                     </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselTrending" data-bs-slide="next">
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselTrending"
+                        data-bs-slide="next">
                         <span class="carousel-control-next-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Next</span>
                     </button>
