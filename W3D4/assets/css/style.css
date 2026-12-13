@@ -1,8 +1,10 @@
+/* logo navbar */
 .navbar-brand img {
     width: 30px;
     height: auto;
 }
 
+/* campanella tonda */
 .btn-icon {
     width: 40px;
     height: 40px;
@@ -10,12 +12,14 @@
     background-color: #f1f1f5;
 }
 
+/* avatar in alto a destra */
 .avatar {
     width: 40px;
     height: 40px;
     object-fit: cover;
 }
 
+/* pallini di notifica e online */
 .dot-notifica {
     background-color: #754ffe;
 }
@@ -23,10 +27,12 @@
 .dot-avatar {
     background-color: #19c795;
 }
+/* sfondo viola dell'hero */
  #hero{
     background-color:#754ffe;
  }
 
+/* bottone verde, in hover un po' più scuro */
 .btn-verde {
     background-color: #19c795;
     color: #fff;
@@ -37,6 +43,7 @@
     color: #fff;
 }
 
+/* misure dei bottoni dell'hero */
 .btn-hero {
     margin-top: 0.5rem;
     padding: 0.75rem 1.25rem;
@@ -45,6 +52,7 @@
     border-radius: 0.25rem;
 }
 
+/* cerchietti arancioni delle icone in info */
 .icon-circle {
     width: 48px;
     height: 48px;
@@ -52,6 +60,7 @@
     color: #e8a15f;
 }
 
+/* spazio tra le sezioni dei corsi, su desktop più grande */
 .sezione-corsi {
     padding: 3rem 0;
 }
@@ -62,16 +71,19 @@
     }
 }
 
+/* avatar piccolo in fondo alle card */
 .avatar-card {
     width: 24px;
     height: 24px;
     object-fit: cover;
 }
 
+/* icona del livello viola */
 .livello {
     color: #754ffe;
 }
 
+/* card: testo piccolo da telefono + transizione per l'hover */
 .card {
     font-size: 0.8125rem;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.075);
@@ -82,20 +94,24 @@
     padding: 0.75rem;
 }
 
+/* titolo sempre alto uguale così le card restano allineate */
 .card-title {
     font-size: 0.875rem;
     min-height: 3.6em;
 }
 
+/* hover card: un po' più grande e con più ombra */
 .card:hover{
     transform: scale(1.03);
     box-shadow: 0px 6px 6px 0px #00000026;
 }
 
+/* spazio dentro le slide sennò la card ingrandita viene tagliata */
 .carousel-item{
     padding: 20px;
 }
 
+/* da desktop testo delle card più grande */
 @media (min-width: 992px) {
     .card {
         font-size: 0.875rem;
@@ -110,10 +126,12 @@
         min-height: 2.4em;
     }
 }
+/* padding ai lati del carousel per farci stare le frecce */
 .carousel {
     padding: 0 1.5rem;
 }
 
+/* frecce del carousel tonde */
 .carousel-control-prev,
 .carousel-control-next {
     width: 36px;
@@ -135,6 +153,7 @@
     right: -12px;
 }
 
+/* icona delle frecce scura (di base è bianca) */
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
     width: 14px;
@@ -143,6 +162,7 @@
     opacity: 0.6;
 }
 
+/* desktop: frecce fuori dalle card */
 @media (min-width: 992px) {
     .carousel {
         padding: 0 3.5rem;
@@ -163,6 +183,7 @@
     }
 }
 
+/* schermi grandi: c'è spazio, frecce ancora più fuori */
 @media (min-width: 1600px) {
     .carousel {
         padding: 0;
@@ -177,6 +198,7 @@
     }
 }
 
+/* schermi grandi: testo delle card come nel mockup */
 @media (min-width: 1400px) {
     .card {
         font-size: 1.125rem;
@@ -187,7 +209,7 @@
     }
 }
 
-/* --- Hero: paragrafo desktop come nel mockup --- */
+/* paragrafo dell'hero più grande e più stretto su desktop */
 @media (min-width: 992px) {
     #hero p {
         font-size: 1.25rem;
@@ -196,11 +218,14 @@
     }
 }
 
+/* menu a tendina dell'avatar (extra) */
 .menu-utente {
     min-width: 260px;
     border-radius: 0.75rem;
 }
 
+
+/* salva: due icone una sopra l'altra, quella piena compare in hover */
 .save {
     position: relative;
     display: inline-block;
@@ -216,4 +241,24 @@
 
 .save:hover .bi-bookmark-fill {
     opacity:1;
+}
+
+/* riga sotto i link della navbar (uso before perché after è già la freccetta) */
+.navbar-nav .nav-link {
+    position: relative;
+}
+
+.navbar-nav .nav-link::before {
+    content: "";
+    position: absolute;
+    left: 0.5rem;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #754ffe;
+    transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::before {
+    width: calc(100% - 1rem);
 }

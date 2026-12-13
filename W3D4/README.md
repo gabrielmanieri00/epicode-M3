@@ -8,6 +8,8 @@
 
 **Card.** Quando passi con il mouse su una card diventa un po' più grande (`scale(1.03)`) e l'ombra si allarga. Ho tenuto l'ingrandimento piccolo e la transizione breve.
 
+**Link della navbar.** Quando passi con il mouse su una voce del menu compare una riga viola sotto che si allunga da sinistra. L'ho fatta con `::before` e non con `::after`, perché Bootstrap usa già `::after` per la freccetta dei menu a tendina.
+
 
 - La classe `shadow-sm` di Bootstrap ha `!important`, quindi la mia ombra in hover non si vedeva. L'ho tolta dalle card rispetto al sito che avevo fatto e ho scritto tutte e due le ombre (normale e in hover) nel mio CSS.
 - Il carousel nasconde tutto quello che esce dai suoi bordi, quindi la card ingrandita veniva tagliata. Ho aggiunto del padding dentro le slide per lasciarle spazio.
