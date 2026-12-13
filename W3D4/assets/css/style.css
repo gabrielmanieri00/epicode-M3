@@ -1,0 +1,208 @@
+.navbar-brand img {
+    width: 30px;
+    height: auto;
+}
+
+.btn-icon {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    background-color: #f1f1f5;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.dot-notifica {
+    background-color: #754ffe;
+}
+
+.dot-avatar {
+    background-color: #19c795;
+}
+ #hero{
+    background-color:#754ffe;
+ }
+
+.btn-verde {
+    background-color: #19c795;
+    color: #fff;
+}
+
+.btn-verde:hover {
+    background-color: #15a87e;
+    color: #fff;
+}
+
+.btn-hero {
+    margin-top: 0.5rem;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border-radius: 0.25rem;
+}
+
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    background-color: #fff3e6;
+    color: #e8a15f;
+}
+
+.sezione-corsi {
+    padding: 3rem 0;
+}
+
+@media (min-width: 992px) {
+    .sezione-corsi {
+        padding: 5rem 0;
+    }
+}
+
+.avatar-card {
+    width: 24px;
+    height: 24px;
+    object-fit: cover;
+}
+
+.livello {
+    color: #754ffe;
+}
+
+.card {
+    font-size: 0.8125rem;
+}
+
+.card-body {
+    padding: 0.75rem;
+}
+
+.card-title {
+    font-size: 0.875rem;
+    min-height: 3.6em;
+}
+
+@media (min-width: 992px) {
+    .card {
+        font-size: 0.875rem;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    .card-title {
+        font-size: 1rem;
+        min-height: 2.4em;
+    }
+}
+.carousel {
+    padding: 0 1.5rem;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 36px;
+    height: 36px;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    background-color: #f8f3f3;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    opacity: 1;
+}
+
+.carousel-control-prev {
+    left: -12px;
+}
+
+.carousel-control-next {
+    right: -12px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 14px;
+    height: 14px;
+    filter: invert(1);
+    opacity: 0.6;
+}
+
+@media (min-width: 992px) {
+    .carousel {
+        padding: 0 3.5rem;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 48px;
+        height: 48px;
+    }
+
+    .carousel-control-prev {
+        left: 0;
+    }
+
+    .carousel-control-next {
+        right: 0;
+    }
+}
+
+@media (min-width: 1600px) {
+    .carousel {
+        padding: 0;
+    }
+
+    .carousel-control-prev {
+        left: -64px;
+    }
+
+    .carousel-control-next {
+        right: -64px;
+    }
+}
+
+@media (min-width: 1400px) {
+    .card {
+        font-size: 1.125rem;
+    }
+
+    .card-title {
+        font-size: 1.125rem;
+    }
+}
+
+/* --- Hero: paragrafo desktop come nel mockup --- */
+@media (min-width: 992px) {
+    #hero p {
+        font-size: 1.25rem;
+        line-height: 1.6;
+        max-width: 30rem;
+    }
+}
+
+.menu-utente {
+    min-width: 260px;
+    border-radius: 0.75rem;
+}
+
+.save {
+    position: relative;
+    display: inline-block;
+}
+
+.bi-bookmark-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.save:hover .bi-bookmark-fill {
+    opacity:1;
+}
