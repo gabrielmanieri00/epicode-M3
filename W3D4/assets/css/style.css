@@ -74,6 +74,8 @@
 
 .card {
     font-size: 0.8125rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.075);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .card-body {
@@ -83,6 +85,15 @@
 .card-title {
     font-size: 0.875rem;
     min-height: 3.6em;
+}
+
+.card:hover{
+    transform: scale(1.03);
+    box-shadow: 0px 6px 6px 0px #00000026;
+}
+
+.carousel-item{
+    padding: 20px;
 }
 
 @media (min-width: 992px) {

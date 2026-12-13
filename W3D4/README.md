@@ -1,26 +1,13 @@
-# W3D1 - Geeks, pagina di corsi online
+# W3D4 - Geeks, transizioni
 
-Pagina di un sito di corsi online rifatta partendo dai mockup (desktop, mobile ed extra), con Bootstrap 5.3 e un po' di CSS mio.
+È il sito dell'esercizio W3D1 (la pagina di corsi online rifatta dai mockup), a cui bisognava aggiungere delle transizioni. La pagina è la stessa, qui ho aggiunto solo le animazioni.
 
-## Cosa c'è
+## Cosa ho aggiunto
 
-- Navbar con menu a tendina, campanella con notifica e avatar
-- Hero viola con titolo, testo e due bottoni
-- Fascia con le 3 caratteristiche del sito
-- Tre sezioni di corsi (Recommended, Most Popular, Trending), ognuna con un carousel di card
-- Footer con copyright e link
-- Extra: menu a tendina che si apre cliccando sull'avatar
+**Pulsante salva.** Quando passi con il mouse sul segnalibro in fondo alla card, si riempie dello stesso colore del bordo. Le icone di Bootstrap Icons non si possono "riempire", quindi ho messo due icone una sopra l'altra dentro uno `span`: quella vuota e quella piena. La piena parte con opacità 0 e in hover passa a 1 con una transizione di mezzo secondo, così sembra che si riempia.
 
-## Scelte
+**Card.** Quando passi con il mouse su una card diventa un po' più grande (`scale(1.03)`) e l'ombra si allarga. Ho tenuto l'ingrandimento piccolo e la transizione breve.
 
-**Navbar.** Da telefono l'ordine cambia rispetto al desktop: logo a sinistra, poi campanella, avatar e hamburger tutti a destra. L'ho fatto con `ms-auto` e le classi `order-lg-*`, così su desktop il menu torna in mezzo.
 
-**Carousel.** Il mockup desktop mostra 4 card, quello mobile 2. Ogni slide ha 4 card: nella prima slide da telefono nascondo la terza e la quarta, nella seconda la prima e la seconda. Così da telefono, scorrendo, si vedono tutte e 4 le card del mockup. Le card extra della seconda slide su desktop (Angular, CSS, Python, WordPress, React) e i loro dati li ho inventati, perché il mockup mostra solo la prima slide.
-
-**Frecce del carousel.** Su desktop stanno fuori dalle card. Sugli schermi più piccoli lo spazio ai lati non bastava e uscivano dallo schermo, quindi ho aggiunto del padding ai lati del carousel: le card si stringono un po' e le frecce ci stanno.
-
-**Card.** I titoli hanno lunghezze diverse e tutto il resto della card scendeva, quindi ho dato al titolo un'altezza minima di 2 righe (3 da telefono). Il testo delle card cresce con lo schermo: piccolo da telefono, dove le card sono strette, più grande da 1400px in su.
-
-**Icone.** Negli assets c'erano due font di icone (`feather.ttf` e `fa-regular-400.woff2`), ma ho usato Bootstrap Icons da CDN, che sono quasi uguali e si usano con una classe.
-
-**Extra.** Il menu dell'avatar è un dropdown di Bootstrap allineato a destra (`dropdown-menu-end`), altrimenti usciva dallo schermo.
+- La classe `shadow-sm` di Bootstrap ha `!important`, quindi la mia ombra in hover non si vedeva. L'ho tolta dalle card rispetto al sito che avevo fatto e ho scritto tutte e due le ombre (normale e in hover) nel mio CSS.
+- Il carousel nasconde tutto quello che esce dai suoi bordi, quindi la card ingrandita veniva tagliata. Ho aggiunto del padding dentro le slide per lasciarle spazio.
