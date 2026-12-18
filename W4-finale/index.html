@@ -70,91 +70,128 @@
     <main class="px-3 px-lg-5">
         <section id="hero" class="d-flex justify-content-between align-items-center flex-wrap">
             <div class="d-flex gap-3 gap-md-5 align-items-center">
-            <h1 class="title text-body-emphasis">TV Shows</h1>
-            <button
-                class="btn btn-dark btn-genres dropdown-toggle d-flex align-items-center justify-content-between"
-                data-bs-toggle="dropdown" aria-expanded="false">
-                Genres
-            </button>
-            <ul class="dropdown-menu dropdown-menu-dark">
-                <li><a class="dropdown-item" href="#">Action</a></li>
-                <li><a class="dropdown-item" href="#">Comedy</a></li>
-                <li><a class="dropdown-item" href="#">Drama</a></li>
-                <li><a class="dropdown-item" href="#">Documentaries</a></li>
-            </ul>
+                <h1 class="title text-body-emphasis">TV Shows</h1>
+                <button
+                    class="btn btn-dark btn-genres dropdown-toggle d-flex align-items-center justify-content-between"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    Genres
+                </button>
+                <ul class="dropdown-menu dropdown-menu-dark">
+                    <li><a class="dropdown-item" href="#">Action</a></li>
+                    <li><a class="dropdown-item" href="#">Comedy</a></li>
+                    <li><a class="dropdown-item" href="#">Drama</a></li>
+                    <li><a class="dropdown-item" href="#">Documentaries</a></li>
+                </ul>
             </div>
             <div class="btn-group btn-group-sm" role="group" aria-label="Tipo di vista">
-                <button type="button" class="btn active btn-outline-secondary" aria-label="Vista elenco"><i class="bi bi-text-left"></i></button>
-                <button type="button" class="btn btn-outline-secondary" aria-label="Vista griglia"><i class="bi bi-grid-fill"></i></button>
+                <button type="button" class="btn active btn-outline-secondary" aria-label="Vista elenco"><i
+                        class="bi bi-text-left"></i></button>
+                <button type="button" class="btn btn-outline-secondary" aria-label="Vista griglia"><i
+                        class="bi bi-grid-fill"></i></button>
             </div>
         </section>
         <section id="trending">
             <h2>Trending Now</h2>
-            <div class="films row g-0">
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/1.png" alt="Unorthodox" class="film img-fluid">
+            <div class="films-wrapper">
+                <div class="films row g-0 flex-nowrap overflow-x-scroll">
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/1.png" alt="Unorthodox" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/2.png" alt="After Life" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/3.png" alt="Vis a vis: il prezzo del riscatto"
+                            class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/4.png" alt="The Place" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/5.png" alt="Summertime" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/6.png" alt="I delitti di Valhalla" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/7.png" alt="L'altra Grace" class="film img-fluid">
+                    </div>
                 </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/2.png" alt="After Life" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/3.png" alt="Vis a vis: il prezzo del riscatto" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/4.png" alt="The Place" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/5.png" alt="Summertime" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/6.png" alt="I delitti di Valhalla" class="film img-fluid">
-                </div>
+                <button type="button" class="arrow arrow-left" aria-label="Scorri a sinistra">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+                <button type="button" class="arrow arrow-right" aria-label="Scorri a destra">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
             </div>
         </section>
         <section id="watch-again">
             <h2>Watch It Again</h2>
-            <div class="films row g-0">
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/7.png" alt="L'altra Grace" class="film img-fluid">
+            <div class="films-wrapper">
+                <div class="films row g-0 flex-nowrap overflow-x-scroll">
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/7.png" alt="L'altra Grace" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/8.png" alt="Virgin River" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/9.png" alt="The English Game" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/10.png" alt="Il metodo Kominsky" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/11.png" alt="Patto d'amore" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/12.png" alt="La casa de las flores" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/13.png" alt="Collateral Beauty" class="film img-fluid">
+                    </div>
                 </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/8.png" alt="Virgin River" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/9.png" alt="The English Game" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/10.png" alt="Il metodo Kominsky" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/11.png" alt="Patto d'amore" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/12.png" alt="La casa de las flores" class="film img-fluid">
-                </div>
+                <button type="button" class="arrow arrow-left" aria-label="Scorri a sinistra">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+                <button type="button" class="arrow arrow-right" aria-label="Scorri a destra">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
             </div>
         </section>
         <section id="newreleases">
             <h2>New Releases</h2>
-            <div class="films row g-0">
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/13.png" alt="Collateral Beauty" class="film img-fluid">
+            <div class="films-wrapper">
+                <div class="films row g-0 flex-nowrap overflow-x-scroll">
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/13.png" alt="Collateral Beauty" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/14.png" alt="Self Made: la vita di Madam C.J. Walker"
+                            class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/15.png" alt="Freud" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/16.png" alt="Grace and Frankie" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/17.png" alt="Lasciati andare" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/18.png" alt="Dogman" class="film img-fluid">
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <img src="./assets/imgs/movies/1.png" alt="Unorthodox" class="film img-fluid">
+                    </div>
                 </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/14.png" alt="Self Made: la vita di Madam C.J. Walker" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/15.png" alt="Freud" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/16.png" alt="Grace and Frankie" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/17.png" alt="Lasciati andare" class="film img-fluid">
-                </div>
-                <div class="col-6 col-md-4 col-lg-2">
-                    <img src="./assets/imgs/movies/18.png" alt="Dogman" class="film img-fluid">
-                </div>
+                <button type="button" class="arrow arrow-left" aria-label="Scorri a sinistra">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+                <button type="button" class="arrow arrow-right" aria-label="Scorri a destra">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
             </div>
         </section>
     </main>
@@ -170,32 +207,58 @@
                 <div class="row gx-5 mb-2">
                     <div class="col-6 col-lg-3">
                         <ul class="list-unstyled mb-2">
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Audio and Subtitles</a></li>
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Media Center</a></li>
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Privacy</a></li>
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Contact Us</a></li>
-                    </ul>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Audio
+                                    and Subtitles</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Media
+                                    Center</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Privacy</a>
+                            </li>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Contact
+                                    Us</a></li>
+                        </ul>
                     </div>
                     <div class="col-6 col-lg-3">
                         <ul class="list-unstyled mb-2">
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Audio Description</a></li>
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Investor Relations</a></li>
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Legal Notices</a></li>
-                    </ul>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Audio
+                                    Description</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Investor
+                                    Relations</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Legal
+                                    Notices</a></li>
+                        </ul>
                     </div>
                     <div class="col-6 col-lg-3">
                         <ul class="list-unstyled mb-2">
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Help Center</a></li>
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Jobs</a></li>
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Cookie Preferences</a></li>
-                    </ul>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Help
+                                    Center</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Jobs</a>
+                            </li>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Cookie
+                                    Preferences</a></li>
+                        </ul>
                     </div>
                     <div class="col-6 col-lg-3">
                         <ul class="list-unstyled mb-2">
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Gift Cards</a></li>
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Terms of Use</a></li>
-                        <li class="mb-2"><a href="#" class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Corporate Information</a></li>
-                    </ul>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Gift
+                                    Cards</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Terms
+                                    of Use</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="link-light link-opacity-50 link-opacity-100-hover link-underline-opacity-0">Corporate
+                                    Information</a></li>
+                        </ul>
                     </div>
                 </div>
                 <div id="copyright">
@@ -210,6 +273,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
+    <script src="./assets/js/script.js"></script>
 
 </body>
 
