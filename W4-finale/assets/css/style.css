@@ -1,0 +1,127 @@
+/* ===== GENERALI ===== */
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #141414;
+    color: #ffffff;
+}
+
+.btn {
+    border-radius: 0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    font-size: 0.7rem;
+    --bs-navbar-brand-padding-y: 0;
+}
+
+.navbar-collapse {
+    font-weight: bold;
+}
+
+.navbar .btn {
+    --bs-btn-font-size: inherit;
+    color: white;
+}
+
+.navbar .btn .bi {
+    font-size: 1.1rem;
+}
+
+.avatar {
+    width: 28px;
+    height: 28px;
+    object-fit: cover;
+}
+
+/* ===== MAIN ===== */
+main {
+    padding-top: 1rem;
+}
+
+h2 {
+    font-size: 1.3rem;
+}
+
+/* ===== INTESTAZIONE (TV Shows) ===== */
+.title {
+    font-size: 1.9rem;
+    font-weight: bold;
+}
+
+#hero .btn-genres {
+    background-color: black;
+    font-size: 0.9em;
+    font-weight: bold;
+    width: 109px;
+    height: 36px;
+    border: 1px solid white;
+}
+
+#hero .btn {
+    border: 1px solid #686868;
+    color: #eeeeee;
+}
+
+#hero .btn-group .btn {
+    padding: 1px 10px;
+}
+
+#hero .btn.active {
+    background-color: transparent;
+    border-color: #eeeeee;
+}
+
+/* ===== RIGHE DI FILM ===== */
+#trending {
+    padding-top: 1.5rem;
+}
+
+#watch-again,
+#newreleases {
+    padding-top: 2.5rem;
+}
+
+.film {
+    padding: 0 1.5px;
+}
+
+@media (hover: hover) {
+    .films div:hover {
+        transform: scale(1.1);
+        z-index: 10;
+        box-shadow: 0 14px 28px rgba(0, 0, 0, 0.75);
+    }
+}
+
+.films div {
+    transition: transform 0.3s ease-in-out 0.1s;
+}
+
+.films div:first-child {
+    transform-origin: left center;
+}
+
+.films div:last-child {
+    transform-origin: right center;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin-top: 4rem;
+    font-size: 0.75rem;
+}
+
+@media (min-width: 992px) {
+    footer {
+        margin-top: 8rem;
+    }
+}
+
+footer .bi {
+    font-size: 1.25rem;
+}
+
+footer .btn {
+    --bs-btn-font-size: inherit;
+}
